@@ -1,4 +1,4 @@
-
+rivals Scripts instant is the best rivals Script, featuring speed and invisibility. Safe and powerful for all your needs.
 
 
 
